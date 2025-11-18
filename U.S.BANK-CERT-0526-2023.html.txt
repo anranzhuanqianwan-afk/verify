@@ -1,0 +1,3 @@
+verify
+ ├── index.html  （可选）
+ └── U.S.BANK-CERT-0526-2023.html   ← 你的验证页面
